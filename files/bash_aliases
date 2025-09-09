@@ -1,0 +1,4 @@
+alias ku='ktd --es7 up --force-recreate'
+alias kul='ktd up --force-recreate'
+alias kd='ktd down'
+alias kshell='ktd --shell'
